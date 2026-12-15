@@ -2,9 +2,7 @@
 #include <WebServer.h>
 #include <ESP32Servo.h>
 
-// ============================================================
-// 1. WI-FI AYARLARI (GitHub'a yuklerken sifreyi gizleyiniz)
-// ============================================================
+
 const char* WIFI_SSID = "wifi";
 const char* WIFI_PASS = "wifi_sifre";
 
